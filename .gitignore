@@ -1,0 +1,16 @@
+# Python sanal ortamı
+venv/
+.venv/
+
+# Python önbellek dosyaları
+__pycache__/
+*.pyc
+
+# IDE dosyaları
+.vscode/
+.idea/
+
+# İşletim sistemi dosyaları
+.DS_Store
+Thumbs.db
+
